@@ -20,7 +20,7 @@ type Pokemon struct {
 	Type  string `json:"type"`
 	XP    int    `json:"xp"`
 	Power string `json:"power"`
-	Level string `json:"level"`
+	Level int    `json:"level"`
 }
 
 // Init func to start the redis server
