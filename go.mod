@@ -1,4 +1,4 @@
-module github.com/eulerbutcooler/rest-server-go
+module github.com/eulerbutcooler/pokemon-rest-go
 
 go 1.22.2
 
